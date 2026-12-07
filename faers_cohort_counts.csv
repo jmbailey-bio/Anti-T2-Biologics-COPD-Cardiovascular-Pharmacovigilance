@@ -1,0 +1,11 @@
+entity,drug_class,openfda_last_updated,max_receivedate,generic_only_all,union_all,reports_missed_by_generic_only,pct_missed_by_generic_only,copd_all_date_n,copd_post_approval_window,copd_post_approval_n,copd_post_approval_serious_n,copd_post_approval_serious_mace_n,asthma_n,atopic_dermatitis_n
+GLOBAL_FAERS_ALL,Background Denominator,2026-10-28,2026-09-30,21054159,21054159,0,0.0,149557,All dates through 2026-09-30,,,,305251,266404
+Dupilumab,IL-4Ra Biologic,2026-10-28,2026-09-30,518489,518552,63,0.01,9720,2024-09-27 to 2026-09-30,8969,2229,57,77587,238379
+Mepolizumab,IL-5 Biologic,2026-10-28,2026-09-30,50431,50462,31,0.06,1270,2025-05-22 to 2026-09-30,706,260,4,30479,70
+Benralizumab,IL-5Ra Biologic,2026-10-28,2026-09-30,20994,21017,23,0.11,241,NA,NA,NA,NA,13521,66
+Tezepelumab,TSLP Biologic,2026-10-28,2026-09-30,6931,9509,2578,27.11,98,NA,NA,NA,NA,5349,24
+Omalizumab,IgE Biologic (CV Label Benchmark),2026-10-28,2026-09-30,87167,87322,155,0.18,516,NA,NA,NA,NA,35514,745
+Trelegy_FF_UMEC_VI,COPD Triple Inhaled (ICS/LAMA/LABA),2026-10-28,2026-09-30,43081,43500,419,0.96,11470,NA,NA,NA,NA,7171,552
+Breztri_BUD_GLY_FOR,COPD Triple Inhaled (ICS/LAMA/LABA),2026-10-28,2026-09-30,0,12191,12191,100.0,2147,NA,NA,NA,NA,1750,121
+Tiotropium,COPD LAMA Comparator,2026-10-28,2026-09-30,152443,164431,11988,7.29,54906,NA,NA,NA,NA,26592,435
+Roflumilast,COPD PDE4 Inhibitor Comparator,2026-10-28,2026-09-30,7259,8225,966,11.74,2806,NA,NA,NA,NA,755,366

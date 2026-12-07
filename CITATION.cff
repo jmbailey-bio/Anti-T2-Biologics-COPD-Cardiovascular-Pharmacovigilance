@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this dataset, analysis code, or preprint, please cite it as below."
+type: software
+title: "Cardiovascular Safety, Eosinophilic Rebound, and Co-Medication Interaction Forensics of Anti-Type 2 Biologics in COPD: Pooled Nine-Trial ClinicalTrials.gov SAE Meta-Analysis, Indication-Stratified OpenFDA FAERS Surveillance, and 2026 FDA Label Audit"
+authors:
+  - family-names: "Bailey"
+    given-names: "Jacob M."
+    orcid: "https://orcid.org/0009-0000-6433-5772"
+    email: "jacob.michael.bailey@gmail.com"
+    affiliation: "Independent Researcher"
+version: "1.0.0"
+date-released: "2026-12-07"
+license: MIT
+repository-code: "https://github.com/jmbailey-bio/Anti-T2-Biologics-COPD-Cardiovascular-Pharmacovigilance"
+keywords:
+  - COPD
+  - eosinophilic COPD
+  - dupilumab
+  - mepolizumab
+  - benralizumab
+  - tezepelumab
+  - cardiovascular safety
+  - MACE
+  - pharmacovigilance
+  - OpenFDA FAERS
+  - ClinicalTrials.gov
+  - meta-analysis
+  - trial sequential analysis
+  - eosinophilic granulomatosis with polyangiitis
