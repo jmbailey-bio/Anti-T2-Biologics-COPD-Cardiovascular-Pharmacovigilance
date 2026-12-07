@@ -1,11 +1,12 @@
 # Cardiovascular Safety, Eosinophilic Rebound, and Co-Medication Interaction Forensics of Anti-Type 2 Biologics in COPD
 
 [![Verified Reproducible](https://github.com/jmbailey-bio/Anti-T2-Biologics-COPD-Cardiovascular-Pharmacovigilance/actions/workflows/verify.yml/badge.svg)](https://github.com/jmbailey-bio/Anti-T2-Biologics-COPD-Cardiovascular-Pharmacovigilance/actions/workflows/verify.yml)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24919051.svg)](https://doi.org/10.5281/zenodo.24919051)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 **Author:** Jacob M. Bailey (Independent Researcher, ORCID: [0009-0000-6433-5772](https://orcid.org/0009-0000-6433-5772))  
-**Preprint:** [Markdown Manuscript](Anti_T2_Biologics_COPD_Cardiovascular_Pharmacovigilance_Preprint.md) | [Typeset PDF](Anti_T2_Biologics_COPD_Cardiovascular_Pharmacovigilance_Preprint.pdf)  
-**Data/Code Repository:** Prepared for release under an MIT License (`jmbailey-bio/Anti-T2-Biologics-COPD-Cardiovascular-Pharmacovigilance`).
+**Preprint:** [Markdown Manuscript](Anti_T2_Biologics_COPD_Cardiovascular_Pharmacovigilance_Preprint.md) | [Typeset PDF](Anti_T2_Biologics_COPD_Cardiovascular_Pharmacovigilance_Preprint.pdf) | **Zenodo DOI:** [10.5281/zenodo.24919051](https://doi.org/10.5281/zenodo.24919051)  
+**Data/Code Repository:** [https://github.com/jmbailey-bio/Anti-T2-Biologics-COPD-Cardiovascular-Pharmacovigilance](https://github.com/jmbailey-bio/Anti-T2-Biologics-COPD-Cardiovascular-Pharmacovigilance) (MIT License)
 
 > **Academic Research Scope:** Retrospective computational meta-analysis of ClinicalTrials.gov trial registries, OpenFDA FAERS spontaneous pharmacovigilance records, and FDA US Prescribing Information (USPI) structured product labeling. Strictly for peer-reviewed scientific discourse; not clinical or prescribing advice.
 

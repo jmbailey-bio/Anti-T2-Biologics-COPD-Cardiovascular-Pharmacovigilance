@@ -3,7 +3,7 @@
 **Jacob M. Bailey**  
 Independent Researcher  
 ORCID: [0009-0000-6433-5772](https://orcid.org/0009-0000-6433-5772) | Email: jacob.michael.bailey@gmail.com  
-Date: December 7, 2026  
+Date: December 7, 2026 | Zenodo DOI: [10.5281/zenodo.24919051](https://doi.org/10.5281/zenodo.24919051)  
 
 > **Academic Research Scope Notice:** This manuscript presents a retrospective computational meta-analysis of public ClinicalTrials.gov trial registries, OpenFDA FAERS spontaneous pharmacovigilance records, and US Prescribing Information structured product labeling prepared strictly for an academic peer-reviewed audience. It does not constitute clinical care recommendations, prescribing guidance, or individual medical advice.
 
