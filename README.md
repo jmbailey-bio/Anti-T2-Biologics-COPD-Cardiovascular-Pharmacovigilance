@@ -2,7 +2,7 @@
 
 Not yet passed internal AI review.
 
-[![Verified Reproducible](https://github.com/jmbailey-bio/Anti-T2-Biologics-COPD-Cardiovascular-Pharmacovigilance/actions/workflows/verify.yml/badge.svg)](https://github.com/jmbailey-bio/Anti-T2-Biologics-COPD-Cardiovascular-Pharmacovigilance/actions/workflows/verify.yml)
+[![Source and artifact checks](https://github.com/jmbailey-bio/Anti-T2-Biologics-COPD-Cardiovascular-Pharmacovigilance/actions/workflows/verify.yml/badge.svg)](https://github.com/jmbailey-bio/Anti-T2-Biologics-COPD-Cardiovascular-Pharmacovigilance/actions/workflows/verify.yml)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24919051.svg)](https://doi.org/10.5281/zenodo.24919051)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
@@ -10,7 +10,7 @@ Not yet passed internal AI review.
 **Preprint:** [Markdown Manuscript](Anti_T2_Biologics_COPD_Cardiovascular_Pharmacovigilance_Preprint.md) | [Typeset PDF](Anti_T2_Biologics_COPD_Cardiovascular_Pharmacovigilance_Preprint.pdf) | **Zenodo DOI:** [10.5281/zenodo.24919051](https://doi.org/10.5281/zenodo.24919051)  
 **Data/Code Repository:** [https://github.com/jmbailey-bio/Anti-T2-Biologics-COPD-Cardiovascular-Pharmacovigilance](https://github.com/jmbailey-bio/Anti-T2-Biologics-COPD-Cardiovascular-Pharmacovigilance) (MIT License)
 
-> **Academic Research Scope:** Retrospective computational meta-analysis of ClinicalTrials.gov trial registries, OpenFDA FAERS spontaneous pharmacovigilance records, and FDA US Prescribing Information (USPI) structured product labeling. Strictly for peer-reviewed scientific discourse; not clinical or prescribing advice.
+> **Academic Research Scope:** Retrospective computational meta-analysis of ClinicalTrials.gov trial registries, OpenFDA FAERS spontaneous pharmacovigilance records, and FDA US Prescribing Information (USPI) structured product labeling. Strictly for scientific discourse; not clinical or prescribing advice.
 
 ---
 
@@ -40,7 +40,7 @@ Extending the three-trial adjudicated 3P-MACE meta-analysis of Mari et al. (*Int
 
 | File | Description |
 | :--- | :--- |
-| `Anti_T2_Biologics_COPD_Cardiovascular_Pharmacovigilance_Preprint.md` | Full peer-reviewed-style academic manuscript |
+| `Anti_T2_Biologics_COPD_Cardiovascular_Pharmacovigilance_Preprint.md` | Manuscript |
 | `Anti_T2_Biologics_COPD_Cardiovascular_Pharmacovigilance_Preprint.pdf` | Typeset publication PDF compiled via Chrome headless |
 | `openfda_client.py` | Portable OpenFDA JSON client (strict validated `NOT_FOUND` vs error handling, exact Fisher underflow −log10*p*, Haldane–Anscombe OR) |
 | `ctgov_copd_biologics_sae_analysis.py` | Pillar 1 script → `ctgov_trial_metadata.csv`, `ctgov_cardiovascular_sae_events.csv`, `ctgov_meta_analysis_summary.csv`, `ctgov_tsa_trajectory.csv` |
